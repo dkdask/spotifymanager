@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations":   
+    [
+        {
+        "name": "Spotify Manager (module)",
+        "type": "debugpy",
+        "request": "launch",
+        "module": "spotifymanager",
+        "cwd": "${workspaceFolder}",
+        "envFile": "${workspaceFolder}/.env",
+        "console": "integratedTerminal",
+        "justMyCode": true
+        }
+    ]
+}
